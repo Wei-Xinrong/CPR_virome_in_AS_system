@@ -13,7 +13,7 @@ defense_system.R: R script for plotting viral defense and antidefense systems
 
 mantel.R: R script for Pearson correlation and Mantel tests evaluating the effects of biotic and abiotic factors on viral community variation \
 NST.R: R script for calculating the modified stochasticity ratio and RCbray metric \
-VPA.R: R script for variation partitioning analysis to quantify the contributions of prokaryotic communities and environmental factors to viral community variation \
+VPA.R: R script for variation partitioning analysis to quantify the contributions of prokaryotic communities and environmental factors to viral community variation 
 
 ### Figure 3
 
@@ -22,8 +22,8 @@ AMG_number.R: R script for plotting viral auxiliary metabolic genes (AMGs)
 
 ### Figure 4
 
-gene_function.R: R script for plotting the functional annotation of active viral genes \ 
-defense_active.R: R script for examining the relationship between viral activity and defense systems \ 
+gene_function.R: R script for plotting the functional annotation of active viral genes \
+defense_active.R: R script for examining the relationship between viral activity and defense systems \
 active_virus.R: R script for plotting viral activity at the family level
 
 ### Figure 5
